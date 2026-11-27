@@ -8,6 +8,7 @@ GitHub Pages で配信する静的 HTML のみを置く。
 - **Your Metronome**: ルート直下（歴史的経緯。移動・リネーム禁止 — 公開済みアプリが URL を直接参照している）
 - **関所ロック（Sekisho Lock）**: `sekisho-lock/` 配下
 - **Say It In Japan**: `say-it-in-japan/` 配下（待機リストページのポリシーのみ）
+- **今日も大切に（Kyou mo Taisetsu ni）**: `kyoumo-taisetsuni/` 配下（プライバシーポリシーのみ）
 
 ## ページ（Your Metronome）
 
@@ -41,6 +42,17 @@ GitHub Pages で配信する静的 HTML のみを置く。
 
 - LP（待機リストページ）専用。アプリ本体の規約・ポリシーはリリース時に別途追加する。
 - 原本 Markdown は japan_travel_phrases リポジトリの `docs/legal/privacy-policy-lp.{ja,en}.md`。
+
+## ページ（今日も大切に / Kyou mo Taisetsu ni）
+
+| ファイル | 公開 URL |
+|---|---|
+| `kyoumo-taisetsuni/index.html` | `https://acer8160.github.io/legal/kyoumo-taisetsuni/` |
+| `kyoumo-taisetsuni/privacy-policy.html`（日本語） | `https://acer8160.github.io/legal/kyoumo-taisetsuni/privacy-policy.html` |
+| `kyoumo-taisetsuni/privacy-policy.en.html`（English） | `https://acer8160.github.io/legal/kyoumo-taisetsuni/privacy-policy.en.html` |
+
+- 買い切り（3日間の無料体験あり）でサブスクリプションがないため、利用規約は置かない（Apple 標準の EULA を使う）。
+- 外部送信なし（第三者 SDK なし）。原本 Markdown はアプリ本体リポジトリ（memento-rot）の `docs/legal/`。
 
 ## 編集ルール
 
